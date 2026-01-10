@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("NaughtsCrossesBackend")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d247354c4e8a1d18bcf948bfa4d936032ec7cffb")]
 [assembly: System.Reflection.AssemblyProductAttribute("NaughtsCrossesBackend")]
 [assembly: System.Reflection.AssemblyTitleAttribute("NaughtsCrossesBackend")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

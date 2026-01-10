@@ -11,7 +11,7 @@ using NaughtsCrossesBackend.Services;
 
 namespace NaughtsCrossesBackend.Controllers
 {
-    [Authorize]
+    // [Authorize]
     [ApiController]
     [Route("api/[controller]")]
     public class GameController : ControllerBase
